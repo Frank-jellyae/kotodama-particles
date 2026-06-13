@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <!-- Physics: atom — nucleus + three electron orbits + electrons -->
+  <g fill="none" stroke="#E8782A" stroke-width="13">
+    <ellipse cx="200" cy="300" rx="150" ry="55" transform="rotate(0,200,300)"/>
+    <ellipse cx="200" cy="300" rx="150" ry="55" transform="rotate(60,200,300)"/>
+    <ellipse cx="200" cy="300" rx="150" ry="55" transform="rotate(120,200,300)"/>
+  </g>
+  <!-- nucleus: packed protons/neutrons -->
+  <g>
+    <circle cx="200" cy="300" r="15" fill="#F5B041"/>
+    <circle cx="183" cy="287" r="14" fill="#8B3A0E"/>
+    <circle cx="217" cy="287" r="14" fill="#F5B041"/>
+    <circle cx="183" cy="313" r="14" fill="#F5B041"/>
+    <circle cx="217" cy="313" r="14" fill="#8B3A0E"/>
+    <circle cx="200" cy="276" r="13" fill="#8B3A0E"/>
+    <circle cx="200" cy="324" r="13" fill="#F5B041"/>
+    <circle cx="169" cy="300" r="13" fill="#F5B041"/>
+    <circle cx="231" cy="300" r="13" fill="#8B3A0E"/>
+  </g>
+  <!-- electrons on orbits -->
+  <g fill="#FDEBD0">
+    <circle cx="350" cy="300" r="16"/>
+    <circle cx="50"  cy="300" r="16"/>
+    <circle cx="275" cy="429.9" r="16"/>
+    <circle cx="125" cy="170.1" r="16"/>
+    <circle cx="125" cy="429.9" r="16"/>
+    <circle cx="275" cy="170.1" r="16"/>
+  </g>
+</svg>

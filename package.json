@@ -1,0 +1,20 @@
+{
+  "name": "kotodama-particles",
+  "private": true,
+  "version": "0.1.0",
+  "description": "言灵粒子 · Kotodama Particles — 英语学科术语的粒子星海学习工具",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}

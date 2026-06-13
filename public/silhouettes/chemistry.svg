@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <!-- Chemistry: Erlenmeyer flask + benzene ring molecule -->
+  <!-- benzene ring (hexagon) floating above -->
+  <g>
+    <polygon points="247.6,157.5 200,185 152.4,157.5 152.4,102.5 200,75 247.6,102.5"
+             fill="none" stroke="#8EB8FF" stroke-width="9" stroke-linejoin="round"/>
+    <!-- inner double-bond hints -->
+    <g stroke="#8EB8FF" stroke-width="5" stroke-linecap="round" opacity="0.85">
+      <line x1="206" y1="92" x2="206" y2="118"/>
+      <line x1="160" y1="119" x2="183" y2="132"/>
+      <line x1="217" y1="158" x2="194" y2="171"/>
+    </g>
+    <!-- atom nodes -->
+    <g fill="#DBEAFE">
+      <circle cx="247.6" cy="157.5" r="9"/><circle cx="200" cy="185" r="9"/>
+      <circle cx="152.4" cy="157.5" r="9"/><circle cx="152.4" cy="102.5" r="9"/>
+      <circle cx="200" cy="75" r="9"/><circle cx="247.6" cy="102.5" r="9"/>
+    </g>
+  </g>
+  <!-- flask -->
+  <g>
+    <!-- glass body -->
+    <path d="M178,252 L110,520 Q104,548 132,548 L268,548 Q296,548 290,520 L222,252 Z"
+          fill="#4B7BF5"/>
+    <!-- neck -->
+    <rect x="180" y="206" width="40" height="50" fill="#4B7BF5"/>
+    <!-- mouth lip -->
+    <rect x="170" y="198" width="60" height="13" rx="5" fill="#6E97F8"/>
+    <!-- liquid -->
+    <path d="M146,402 Q173,388 200,396 Q227,404 254,398 L278,512 Q282,532 262,534 L138,534 Q118,532 122,512 Z"
+          fill="#1E3A8A"/>
+    <!-- bubbles -->
+    <g fill="#8EB8FF">
+      <circle cx="192" cy="486" r="11"/>
+      <circle cx="220" cy="506" r="7"/>
+      <circle cx="172" cy="458" r="6"/>
+      <circle cx="208" cy="464" r="5"/>
+      <circle cx="238" cy="492" r="6"/>
+    </g>
+  </g>
+</svg>
